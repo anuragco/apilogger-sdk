@@ -50,3 +50,18 @@ coverage/
 # Build outputs
 dist/
 build/
+
+verify-publish.js
+quick-publish.ps1
+update-package.ps1
+
+# Examples (users can see on npm/GitHub)
+example.js
+
+# Internal Documentation (not for public repo)
+COMPARISON.md
+PROJECT_STRUCTURE.md
+PUBLISHING.md
+READY_TO_PUBLISH.md
+README-ADVANCED.md
+BACKEND_GUIDE.md

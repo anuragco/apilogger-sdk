@@ -22,10 +22,10 @@ const logger = apiLogger({
     debug: true,
     
     // Advanced features
-    enableSystemMetrics: true,  // CPU, memory, event loop monitoring
-    enableAdaptiveSampling: true, // Intelligent request sampling
-    enableErrorTracking: true, // Capture and group errors
-    enableCompression: true, // Compress payloads
+    enableSystemMetrics: false,  // CPU, memory, event loop monitoring
+    enableAdaptiveSampling: false, // Intelligent request sampling
+    enableErrorTracking: false, // Capture and group errors
+    enableCompression: false, // Compress payloads
     
     // Adaptive sampling config
     minSampleRate: 0.1,  // Sample minimum 10% of traffic
@@ -266,12 +266,12 @@ app.listen(PORT, () => {
 // Background Jobs (Custom Metrics Example)
 // ============================================
 
-// Simulate background job metrics
-setInterval(() => {
-    logger.increment('background.jobs.executed', 1);
-    logger.histogram('background.job.duration', Math.random() * 1000);
-    logger.gauge('background.queue.size', Math.floor(Math.random() * 20));
-}, 10000);
+// Uncomment to simulate background job metrics
+// setInterval(() => {
+//     logger.increment('background.jobs.executed', 1);
+//     logger.histogram('background.job.duration', Math.random() * 1000);
+//     logger.gauge('background.queue.size', Math.floor(Math.random() * 20));
+// }, 10000);
 
 // Graceful shutdown
 process.on('SIGTERM', async () => {
