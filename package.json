@@ -1,6 +1,6 @@
 {
   "name": "apilogger-sdk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Enterprise-grade monitoring SDK - Smarter than DataDog with adaptive sampling, circuit breaker, system metrics, error tracking, and zero dependencies",
   "main": "index.js",
   "scripts": {
