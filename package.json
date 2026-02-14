@@ -1,0 +1,63 @@
+{
+  "name": "apilogger-sdk",
+  "version": "1.0.1",
+  "description": "Enterprise-grade monitoring SDK - Smarter than DataDog with adaptive sampling, circuit breaker, system metrics, error tracking, and zero dependencies",
+  "main": "index.js",
+  "scripts": {
+    "test": "node example.js",
+    "example": "node example.js",
+    "example:advanced": "node example-advanced.js",
+    "verify": "node verify-publish.js",
+    "prepublishOnly": "node verify-publish.js"
+  },
+  "keywords": [
+    "express",
+    "middleware",
+    "telemetry",
+    "monitoring",
+    "metrics",
+    "apm",
+    "observability",
+    "logging",
+    "performance",
+    "datadog-alternative",
+    "newrelic-alternative",
+    "adaptive-sampling",
+    "circuit-breaker",
+    "system-metrics",
+    "error-tracking",
+    "custom-metrics",
+    "enterprise",
+    "analytics",
+    "instrumentation",
+    "api-monitoring",
+    "request-tracking",
+    "latency",
+    "zero-dependency"
+  ],
+  "author": "Anurag",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anuragco/apilogger-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anuragco/apilogger-sdk/issues"
+  },
+  "homepage": "https://github.com/anuragco/apilogger-sdk#readme",
+  "files": [
+    "index.js",
+    "src/",
+    "README.md",
+    "README-ADVANCED.md",
+    "QUICKSTART.md",
+    "BACKEND_GUIDE.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "express": "^4.0.0 || ^5.0.0"
+  }
+}

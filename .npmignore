@@ -1,0 +1,52 @@
+# Development files
+example.js
+example-advanced.js
+COMPARISON.md
+PROJECT_STRUCTURE.md
+
+# Documentation (large files - users can read on GitHub)
+# Keep README.md, README-ADVANCED.md, QUICKSTART.md, BACKEND_GUIDE.md
+
+# Test files
+test/
+tests/
+*.test.js
+*.spec.js
+
+# Development configs
+.eslintrc*
+.prettierrc*
+.editorconfig
+tsconfig.json
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+dist/
+build/
